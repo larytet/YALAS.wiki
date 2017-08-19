@@ -3,4 +3,5 @@ Welcome to the YALAS wiki!
 * Parse Packages.gz https://stackoverflow.com/questions/16568621/how-to-query-and-manage-debian-package-repositories-in-python
 * Parse repodata/repomd.xml  https://nessy.info/?p=567
 * http://rpm-software-management.github.io/librepo/index.html  - handle Yum metadata
-* https://github.com/xolox/python-deb-pkg-tools  ,  https://pypi.python.org/pypi/deb-pkg-tools
+* https://github.com/xolox/python-deb-pkg-tools  ,  https://pypi.python.org/pypi/deb-pkg-tools 
+*  How to create a deb repo https://askubuntu.com/questions/26534/apt-get-doesnt-see-packages-in-my-trivial-repository
