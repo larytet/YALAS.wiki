@@ -1,3 +1,4 @@
 Welcome to the YALAS wiki!
 
 * Parse Packages.gz https://stackoverflow.com/questions/16568621/how-to-query-and-manage-debian-package-repositories-in-python
+* Parse repodata/repomd.xml  https://nessy.info/?p=567
