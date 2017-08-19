@@ -4,4 +4,4 @@ Welcome to the YALAS wiki!
 * Parse repodata/repomd.xml  https://nessy.info/?p=567
 * http://rpm-software-management.github.io/librepo/index.html  - handle Yum metadata
 * https://github.com/xolox/python-deb-pkg-tools  ,  https://pypi.python.org/pypi/deb-pkg-tools 
-*  How to create a deb repo https://askubuntu.com/questions/26534/apt-get-doesnt-see-packages-in-my-trivial-repository
+*  How to create a deb repo https://askubuntu.com/questions/26534/apt-get-doesnt-see-packages-in-my-trivial-repository ,  http://www.handheldshell.com/software/python_bdist_debian.html
