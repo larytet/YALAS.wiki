@@ -5,4 +5,4 @@ Welcome to the YALAS wiki!
 * http://rpm-software-management.github.io/librepo/index.html  - handle Yum metadata
 * https://github.com/xolox/python-deb-pkg-tools  ,  https://pypi.python.org/pypi/deb-pkg-tools 
 *  How to create a deb repo https://askubuntu.com/questions/26534/apt-get-doesnt-see-packages-in-my-trivial-repository ,  http://www.handheldshell.com/software/python_bdist_debian.html ,  https://askubuntu.com/questions/974/how-can-i-install-software-or-packages-without-internet-offline
-* Debian repo format https://wiki.debian.org/DebianRepository/Format?action=show&redirect=RepositoryFormat
+* Debian repo format https://wiki.debian.org/DebianRepository/Format
