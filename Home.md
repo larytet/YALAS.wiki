@@ -1,6 +1,3 @@
-Welcome to the YALAS wiki!
-
-
 Pattern recognition on events is by itself a good idea.
 We do it at Microsoft but not at this low level.
 There’s no need to go that low to notice suspicious patterns.
@@ -14,3 +11,8 @@ But there are a lot of questions to answer / things to prove before knowing if i
 Being good at Kernel programming will help a lot for the first steps of collection / preprocessing, to transform the raw data into signals on which you can train a neural network.
 
 Last thought: the overhead on the endpoint to collect all these events needs to be measured. It sounds huge.
+
+
+Links
+
+*  http://www.cs.columbia.edu/~jdd/papers/isca13_malware.pdf
