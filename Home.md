@@ -15,4 +15,5 @@ Last thought: the overhead on the endpoint to collect all these events needs to 
 
 Links
 
-*  http://www.cs.columbia.edu/~jdd/papers/isca13_malware.pdf
+*  http://www.cs.columbia.edu/~jdd/papers/isca13_malware.pdf On the Feasibility of Online Malware Detection with
+Performance Counters
